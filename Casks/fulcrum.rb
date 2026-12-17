@@ -10,25 +10,25 @@ cask "fulcrum" do
     end
   end
 
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "5a19339031a9a6f33ace3f7685f6b591fda87a945413e6fbe7dc5b683b4dff14"
+      sha256 "1ee9cf9e41f8bb52ba1d0e30787dbf6baf155f0a17b09b27cea54187860c0353"
       url "https://github.com/headwayio/fulcrum-cli/releases/download/v#{version}/fulcrum_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "90f0a60e625c83659f70e31a2b06489246eb19540621e352de6b8e2bba0b1270"
+      sha256 "12663f773c521d1beb1ab5a8448737c7b123357f9b154e5f705def5795d000fc"
       url "https://github.com/headwayio/fulcrum-cli/releases/download/v#{version}/fulcrum_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9c150d8e66b373137ccb258aa990d77ed7b91b32092bcb9e91eb780d2eb7cf05"
+      sha256 "c4d7db6b5497a37c4ab73527223df3b1a9f108ccfc3e18d80ee6bcdee3a5f1be"
       url "https://github.com/headwayio/fulcrum-cli/releases/download/v#{version}/fulcrum_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "826abc942ee2bab59baa71ec83983a70cf3c8577f8f51f55e17253556c47781e"
+      sha256 "bb75c7c889f130a3c4d6a41058f94ec969bac3be23d509eb64dec77b1950de71"
       url "https://github.com/headwayio/fulcrum-cli/releases/download/v#{version}/fulcrum_Linux_x86_64.tar.gz"
     end
   end
